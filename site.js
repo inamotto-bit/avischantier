@@ -3,12 +3,8 @@
   'use strict';
   var C = window.AC_CONFIG || {};
 
-  // Boutons d'achat : lien Stripe si configuré, sinon essai dans l'application.
-  document.querySelectorAll('[data-buy]').forEach(function (a) {
-    var url = a.getAttribute('data-buy') === 'annuel' ? C.stripeAnnuel : C.stripeMensuel;
-    // Sans lien Stripe, on garde le href par défaut (app.html) pour l'essai.
-    if (url) { a.setAttribute('href', url); a.setAttribute('rel', 'noopener'); }
-  });
+  // Boutons d'essai : ils mènent toujours à l'application (essai 14 j sans carte).
+  // Le paiement Stripe se fait ensuite depuis l'application (écran Abonnement).
 
   // Contact : masqué tant que l'e-mail n'est pas renseigné.
   document.querySelectorAll('[data-contact]').forEach(function (el) {
