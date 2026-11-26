@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AvisChantier - Application</title>
+<meta name="theme-color" content="#14382b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="appbar"><div class="wrap"><strong id="title">AvisChantier</strong><a href="index.html" class="appbar-link">Présentation</a></div></header>
+<main><div class="wrap narrow" id="app"></div></main>
+<nav class="tabs" id="tabs" aria-label="Navigation principale" hidden></nav>
+<div id="toasts" aria-live="polite"></div>
+<div id="printRoot" aria-hidden="true"></div>
+<script src="vendor/qrcode.js"></script>
+<script src="config.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
